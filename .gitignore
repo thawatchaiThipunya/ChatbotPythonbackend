@@ -1,0 +1,29 @@
+# Environment & Secrets
+.env
+
+# Internal docs (ไม่ขึ้น GitHub)
+IMPLEMENTATION_PLAN.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Test output
+test_results_*.json
+quick_test.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
